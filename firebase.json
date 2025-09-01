@@ -1,0 +1,50 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "newsapp-42054",
+          "appId": "1:87472630183:android:13f8c5e6d7bb7b8a006e82",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "newsapp-42054",
+          "configurations": {
+            "android": "1:87472630183:android:13f8c5e6d7bb7b8a006e82",
+            "ios": "1:87472630183:ios:79b67326f63e43c7006e82",
+            "macos": "1:87472630183:ios:79b67326f63e43c7006e82",
+            "web": "1:87472630183:web:d837ad4d16c7875c006e82",
+            "windows": "1:87472630183:web:e631d8feda8be8e5006e82"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ],
+  "emulators": {
+    "functions": {
+      "port": 5001
+    },
+    "ui": {
+      "enabled": true
+    },
+    "singleProjectMode": true
+  }
+}
